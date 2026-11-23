@@ -1,0 +1,10 @@
+
+streamlit[pdf]
+groq
+sentence-transformers
+faiss-cpu
+pypdf
+numpy
+pandas
+rank-bm25
+python-dotenv
